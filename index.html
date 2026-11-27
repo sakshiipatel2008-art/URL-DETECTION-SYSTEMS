@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>URL Detective | Cyber Safety Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-icon">⌁</span> URL <b>DETECTIVE</b></div>
+    <span class="top-tag">CYBER SAFETY • STUDENT PROJECT</span>
+  </header>
+
+  <main>
+    <section class="hero collage">
+      <div class="hero-copy">
+        <p class="eyebrow">THE INTERNET IS BIG. STAY SMART.</p>
+        <h1>Think before<br><span>you click.</span></h1>
+        <p class="intro">A simple URL checker that helps you spot common address-format mistakes before opening a link.</p>
+        <a class="jump-link" href="#checker">TRY THE URL CHECKER <span>↘</span></a>
+      </div>
+      <div class="hero-art" aria-label="Decorative cyber security illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="shield">✓</div>
+        <div class="sticker sticker-yellow">STAY<br>ALERT!</div>
+        <div class="sticker sticker-pink">CYBER<br>SMART</div>
+        <span class="spark spark-one">✳</span><span class="spark spark-two">✦</span>
+        <div class="tiny-url">https://www.example.com</div>
+      </div>
+    </section>
+
+    <section class="checker-section" id="checker">
+      <div class="section-heading">
+        <p class="eyebrow">01 / TEST A LINK</p>
+        <h2>Is this URL looking right?</h2>
+        <p>Paste a URL below. We'll check its structure and explain what we find.</p>
+      </div>
+      <div class="checker-card">
+        <label for="urlInput">WEBSITE ADDRESS</label>
+        <div class="input-row">
+          <input id="urlInput" type="text" placeholder="https://www.example.com" autocomplete="off">
+          <button id="checkBtn">Check URL <span>→</span></button>
+        </div>
+        <p class="hint">Try: https://www.google.com</p>
+        <div id="result" class="result" aria-live="polite">
+          <span class="result-icon">◎</span>
+          <div><strong>Your result will appear here.</strong><p>Enter a link to begin the check.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="rules-section">
+      <div class="section-heading">
+        <p class="eyebrow">02 / KNOW THE PARTS</p>
+        <h2>Read a URL like a detective.</h2>
+        <p>Each part has a job. Learn the pattern before you trust a link.</p>
+      </div>
+      <div class="url-breakdown">
+        <div class="url-line"><span class="https">https://</span><span class="www">www.</span><span class="domain">example</span><span class="dot">.</span><span class="tld">com</span></div>
+        <div class="part-grid">
+          <article class="part-card blue"><b>01 · HTTPS</b><p>Secure connection protocol. Prefer HTTPS, but remember it does not prove a site is trustworthy.</p></article>
+          <article class="part-card yellow"><b>02 · WWW</b><p>A common subdomain prefix. It is not compulsory on every legitimate website.</p></article>
+          <article class="part-card pink"><b>03 · DOMAIN</b><p>The website's chosen name, such as “example”. Check spelling carefully.</p></article>
+          <article class="part-card green"><b>04 · EXTENSION</b><p>The ending, such as .com, .org, .in or .gov. It gives a clue about the domain type.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="extensions-section">
+      <p class="eyebrow">03 / EXTENSION SPOTLIGHT</p>
+      <h2>What does the ending tell you?</h2>
+      <div class="extension-grid">
+        <div class="extension-tile"><span>.com</span><b>Commercial</b><small>Commonly used by businesses and commercial sites.</small></div>
+        <div class="extension-tile"><span>.org</span><b>Organisation</b><small>Often used by organisations, including non-profits.</small></div>
+        <div class="extension-tile"><span>.in</span><b>India</b><small>India's country-code top-level domain.</small></div>
+        <div class="extension-tile"><span>.gov</span><b>Government</b><small>Reserved for eligible government use; .gov.in is used in India.</small></div>
+      </div>
+    </section>
+
+    <section class="safety-section collage-small">
+      <div>
+        <p class="eyebrow">04 / THE SMART CLICK CHECKLIST</p>
+        <h2>Pause. Check. Then click.</h2>
+      </div>
+      <ul>
+        <li><span>✓</span> Check the spelling of the domain.</li>
+        <li><span>✓</span> Be careful with unexpected shortened links.</li>
+        <li><span>✓</span> Don't enter passwords from suspicious messages.</li>
+        <li><span>✓</span> Verify important links through an official source.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer><span>URL DETECTIVE</span><span>Learn • Notice • Stay Safe</span><span>CYBER SECURITY PROJECT</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
